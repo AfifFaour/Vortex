@@ -1,0 +1,145 @@
+/* AccCss.css - Modern clean design */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background:#444;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Fullscreen-width navigation bar */
+.navbar {
+  width: 100%;
+  background-color: black;
+  padding: 2px 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.nav-logo .logo {
+  height: 30px;
+}
+
+/* Prevent content from going under fixed navbar */
+.content {
+  margin-top: 80px;
+}
+
+
+#container {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+.logo {
+  height: 50px;
+  width: 100%;
+}
+
+.content {
+  background-color: white;
+  padding: 40px;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #333;
+  font-size: 26px;
+}
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 16px;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #444;
+}
+
+input {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  border-color: #667eea;
+  outline: none;
+}
+
+.btn {
+  margin-top: 24px;
+  padding: 12px;
+  background-color: #667eea;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #5565c1;
+}
+
+#plog {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+#plog a {
+  color: #667eea;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#plog a:hover {
+  text-decoration: underline;
+}

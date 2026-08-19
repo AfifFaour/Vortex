@@ -1,0 +1,510 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+#container {
+  flex: 1;
+}
+
+body {
+  background-color: #ccc;
+  color: black;
+
+
+}
+
+header {
+  display: flex;
+  padding: 12px;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+
+}
+
+.logo {
+  height: 20px;
+  width: auto;
+  object-fit: contain;
+}
+
+
+.SearchBar {
+  display: none;
+  background-color: black;
+  padding: 10px;
+  top: 47px;
+  left: 0px;
+  position: absolute;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  width: 100%;
+  height: 50%;
+  text-align: center;
+}
+
+
+.SearchBar input {
+  color: darkblue;
+  font-size: 18px;
+  border: 2px solid darkblue;
+  padding: 10px 25px;
+  text-align: center;
+  background: black;
+  width: 590px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+
+
+.SearchBar input:active {
+  box-shadow: 0px 0px 14px darkblue inset;
+}
+
+.search-icon {
+  font-size: 20px;
+  cursor: pointer;
+  color: #ccc;
+  margin: 2px;
+}
+
+.search-icon:hover {
+  color: darkblue;
+}
+
+#CreateAcc,
+#Acc {
+  text-align: center;
+  text-decoration: none;
+  color: #ccc;
+  background-color: darkblue;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  padding: 5px;
+}
+
+#CreateAcc :hover {
+  color: blanchedalmond;
+  text-decoration: underline;
+
+}
+
+.main-nav {
+  list-style: none;
+  display: flex;
+  padding: 0;
+  margin: 0;
+}
+
+.main-nav>li {
+  position: relative;
+}
+
+.main-nav>li>a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 15px 20px;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.main-nav>li>a:hover {
+  color: darkblue;
+}
+
+.products-link {
+  color: darkblue !important;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 120%;
+  right: -250%;
+  background-color: white;
+  min-width: 800px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: 1000;
+  border-top: 3px solid darkblue;
+}
+
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 30px;
+}
+
+.product-category {
+  padding: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.product-category h4 {
+  color: #333;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid darkblue;
+  font-family: Verdana, Geneva, Tahoma, sans-serif ;
+}
+
+.product-category ul {
+  list-style: none;
+  padding: 0;
+}
+
+.product-category li {
+  margin-bottom: 8px;
+}
+
+.product-category a {
+  color: #666;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 5px 0;
+  display: block;
+  transition: color 0.3s ease;
+}
+
+.product-category a:hover {
+  color: darkblue;
+  padding-left: 5px;
+}
+
+
+.pname {
+  display: flex;
+  justify-content: left;
+  color: #ccc;
+
+}
+
+.lapback {
+  width: 100%;
+  height: 100%;
+  -webkit-mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+}
+
+
+#lapa {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  margin-top: -180px;
+  color: magenta;
+}
+
+#lapa::selection {
+  color: #ccc;
+}
+
+/* Universal black selection */
+::selection {
+  background: rgba(0, 0, 0, 0.8) !important;
+
+}
+
+::-moz-selection {
+  background: rgba(0, 0, 0, 0.8) !important;
+
+}
+
+
+.carousel-container {
+  position: relative;
+  width: 100%;
+  height: 85vh;
+  overflow: hidden;
+  margin: auto;
+  background-color: black;
+
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+}
+
+
+.carousel-slide {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: all 0.6s ease;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.carousel-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+  border-radius: 8px;
+  pointer-events: none;
+  /* Prevent interaction on hidden slides */
+}
+
+.carousel-image.active {
+  opacity: 1;
+  pointer-events: auto;
+  position: relative;
+  /* So active image is on top */
+}
+
+.imgs {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+#lapa h2 {
+    font-size: 36px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    margin: 20px 0;
+    letter-spacing: 2px;
+}
+
+.desc {
+    text-align: center;
+    margin: 40px 0;
+}
+
+#title h1 {
+    font-size: 48px;
+    font-weight: bold;
+    background: linear-gradient(135deg, #8B5CF6, #A855F7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: 3px;
+}
+
+.performance-banner {
+    background: linear-gradient(135deg, #8B5CF6, #A855F7);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border-radius: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(139, 92, 246, 0.3);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 180px);
+    gap: 15px;
+    margin-bottom: 30px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 20px;
+}
+
+.feature-card {
+    background: #5a5a5a;
+    border-radius: 15px;
+    padding: 20px;
+    overflow: hidden;
+    display:inline-flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: white;
+    justify-content: space-between;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.feature-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 6px;
+    z-index: 2;
+    position: relative;
+    color: white;
+    line-height: 1.2;
+}
+
+.feature-subtitle {
+    font-size: 12px;
+    opacity: 0.9;
+    margin-bottom: 12px;
+    z-index: 2;
+    position: relative;
+    color: #ccc;
+    line-height: 1.3;
+}
+
+.detimgs {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: auto;
+    object-fit: contain;
+    align-self: center;
+    max-height: 100px;
+    flex-shrink: 0;
+}
+
+/* Feature Card Specific Layouts */
+.feature-card:nth-child(1) {
+    /* Quad-Fan Force - Large card top left */
+    grid-column: 1 / 2;
+    grid-row: 1 / 3;
+}
+
+.feature-card:nth-child(1) .detimgs {
+    max-height: 140px;
+}
+
+.feature-card:nth-child(2) {
+    /* Premium Power Delivery - Medium card top right */
+    grid-column: 2 / 4;
+    grid-row: 1 / 2;
+}
+
+.feature-card:nth-child(3) {
+    /* Protective PCB Coating - Wide card */
+    grid-column: 2 / 4;
+    grid-row: 2 / 3;
+}
+
+.feature-card:nth-child(4) {
+    /* Patented Vapor Chamber - Small card */
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+}
+
+.feature-card:nth-child(5) {
+    /* Engineered Fin Spacing - Small card */
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+}
+
+.feature-card:nth-child(6) {
+    /* GPU Tweak III - Small bottom left */
+    grid-column: 1 / 2;
+    grid-row: 4 / 5;
+}
+
+.feature-card:nth-child(7) {
+    /* Perfect PSU Companion - Large card bottom right */
+    grid-column: 3 / 4;
+    grid-row: 3 / 5;
+}
+
+.feature-card:nth-child(7) .detimgs {
+    max-height: 140px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .dropdown-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .dropdown-menu {
+        min-width: 250px;
+    }
+    
+    #lapa h2 {
+        font-size: 28px;
+    }
+    
+    #title h1 {
+        font-size: 36px;
+    }
+    
+    .performance-banner {
+        font-size: 24px;
+        padding: 20px;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(7, auto);
+        gap: 15px;
+    }
+    
+    .feature-card:nth-child(1),
+    .feature-card:nth-child(2),
+    .feature-card:nth-child(3),
+    .feature-card:nth-child(4),
+    .feature-card:nth-child(5),
+    .feature-card:nth-child(6),
+    .feature-card:nth-child(7) {
+        grid-column: 1;
+        grid-row: auto;
+    }
+    
+    .feature-card {
+        min-height: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    #container {
+        padding: 0 15px;
+    }
+    
+    #lapa h2 {
+        font-size: 24px;
+    }
+    
+    #title h1 {
+        font-size: 28px;
+    }
+    
+    .performance-banner {
+        font-size: 20px;
+        padding: 15px;
+    }
+    
+    .feature-card {
+        padding: 20px;
+        min-height: 160px;
+    }
+    
+    .feature-title {
+        font-size: 18px;
+    }
+    
+    .feature-subtitle {
+        font-size: 12px;
+    }
+}
