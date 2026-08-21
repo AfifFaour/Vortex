@@ -1,4 +1,4 @@
-name: Deploy Vortex showcase to GitHub Pages
+name: Deploy Vortex website to GitHub Pages
 
 on:
   push:
@@ -29,10 +29,10 @@ jobs:
         with:
           enablement: true
 
-      - name: Upload site
+      - name: Upload original Vortex website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './site'
+          path: './Project'
 
       - name: Deploy
         id: deployment
