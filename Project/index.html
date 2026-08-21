@@ -27,8 +27,8 @@
         </li>
       </ul>
       <form action="#" method="GET" class="search-form" id="searchForm">
-        <i class="fas fa-search search-icon" onclick="toggleSearchBar()"></i>
-        <div class="SearchBar" id="SearchBar"><input type="text" name="query" placeholder="Search products" autocomplete="off" /></div>
+        <button type="button" class="search-icon" aria-label="Open product search" aria-controls="SearchBar" aria-expanded="false"><i class="fas fa-search" aria-hidden="true"></i></button>
+        <div class="SearchBar" id="SearchBar"><input type="search" name="query" placeholder="Search products" autocomplete="off" aria-label="Search products" /></div>
       </form>
     </header>
 
@@ -55,7 +55,7 @@
     </div>
     <br /><br />
   </div>
-  <footer><nav class="navb"><li><a href="aboutV.html">about V</a></li></nav><p>&copy; V - Vortex</p></footer>
+  <footer><nav class="navb"><li><a class="about-v" href="aboutV.html">about V</a></li></nav><p>&copy; V - Vortex</p></footer>
   <script src="JS.js"></script>
 </body>
 </html>
