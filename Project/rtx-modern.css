@@ -1,0 +1,201 @@
+/* Vortex GPU Product Pages
+   A custom Vortex visual layer for the RTX 5080 / 5090 pages.
+   Built with plain CSS to keep the project faithful to the original HTML/CSS/JS work.
+*/
+
+:root {
+  --vortex-blue: #111b8f;
+  --vortex-blue-light: #3344d8;
+  --vortex-dark: #080808;
+  --vortex-panel: #141414;
+  --vortex-panel-2: #1d1d1d;
+  --vortex-text: #f4f4f4;
+  --vortex-muted: #a7a7a7;
+  --vortex-line: rgba(255,255,255,.1);
+}
+
+body.gpu-page {
+  background: #070707;
+  color: var(--vortex-text);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.gpu-page #container { background: #070707; }
+.gpu-page header { position: relative; z-index: 20; border-bottom: 1px solid var(--vortex-line); }
+.gpu-page .logo { height: 24px; }
+.gpu-page .products-link { color: #fff !important; }
+
+.gpu-hero {
+  position: relative;
+  min-height: 590px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 70% 45%, rgba(36,51,180,.34), transparent 34%),
+    linear-gradient(135deg, #050505 0%, #0d0d0d 55%, #111 100%);
+  border-bottom: 1px solid var(--vortex-line);
+}
+
+.gpu-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, rgba(0,0,0,.9), transparent 55%, rgba(17,27,143,.16));
+  pointer-events: none;
+}
+
+.gpu-hero-inner {
+  width: min(1180px, 92%);
+  min-height: 590px;
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  align-items: center;
+  gap: 30px;
+  position: relative;
+  z-index: 1;
+}
+
+.gpu-copy { padding: 55px 0; }
+.gpu-eyebrow {
+  display: inline-block;
+  color: #8f9aff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+  text-transform: uppercase;
+}
+.gpu-copy h1 {
+  font-size: clamp(48px, 7vw, 88px);
+  line-height: .92;
+  margin: 0 0 18px;
+  letter-spacing: -3px;
+  color: #fff;
+}
+.gpu-copy h1 span {
+  display: block;
+  color: #5969e8;
+  font-size: .52em;
+  letter-spacing: 4px;
+  margin-top: 13px;
+}
+.gpu-tagline {
+  max-width: 530px;
+  color: #c4c4c4;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0 0 28px;
+}
+.gpu-stats { display: flex; flex-wrap: wrap; gap: 10px; }
+.gpu-stat {
+  border: 1px solid rgba(89,105,232,.45);
+  background: rgba(17,27,143,.13);
+  border-radius: 10px;
+  padding: 11px 15px;
+  font-size: 12px;
+  color: #ddd;
+}
+.gpu-stat strong { display: block; color: #fff; font-size: 15px; margin-bottom: 3px; }
+
+.gpu-visual {
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.gpu-visual img {
+  width: 100%;
+  max-height: 470px;
+  object-fit: contain;
+  filter: drop-shadow(0 25px 45px rgba(0,0,0,.75));
+  transform: scale(1.03);
+}
+
+.gpu-section { width: min(1180px, 92%); margin: 0 auto; padding: 65px 0; }
+.gpu-section-heading { margin-bottom: 28px; }
+.gpu-section-heading .eyebrow { color: #5969e8; font-size: 11px; letter-spacing: 3px; font-weight: 700; }
+.gpu-section-heading h2 { font-size: clamp(28px, 4vw, 44px); margin: 8px 0; }
+.gpu-section-heading p { color: var(--vortex-muted); max-width: 680px; line-height: 1.7; }
+
+.performance-banner {
+  width: min(1180px, 92%);
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 25px 30px;
+  border-radius: 14px;
+  background: linear-gradient(100deg, #111b8f, #2638c5 65%, #111b8f);
+  border: 1px solid rgba(126,140,255,.45);
+  box-shadow: 0 18px 45px rgba(0,0,0,.4);
+  font-size: clamp(20px, 3vw, 30px);
+  text-align: left;
+  letter-spacing: 1px;
+}
+.performance-banner::before { content: "VORTEX PERFORMANCE / "; opacity: .65; font-size: .55em; letter-spacing: 2px; }
+
+.features-grid {
+  width: min(1180px, 92%);
+  margin: 30px auto 70px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-auto-rows: minmax(205px, auto);
+  gap: 16px;
+}
+.feature-card {
+  min-height: 0;
+  box-sizing: border-box;
+  padding: 24px;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #1b1b1b, #101010);
+  border: 1px solid var(--vortex-line);
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+.feature-card::after {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  right: -50px;
+  bottom: -50px;
+  background: rgba(51,68,216,.16);
+  border-radius: 50%;
+  filter: blur(20px);
+}
+.feature-card:hover { transform: translateY(-5px); border-color: rgba(89,105,232,.6); box-shadow: 0 18px 35px rgba(0,0,0,.35); }
+.feature-card:nth-child(1) { grid-column: span 5; grid-row: span 2; }
+.feature-card:nth-child(2) { grid-column: span 7; }
+.feature-card:nth-child(3) { grid-column: span 7; }
+.feature-card:nth-child(4), .feature-card:nth-child(5), .feature-card:nth-child(6) { grid-column: span 4; }
+.feature-card:nth-child(7) { grid-column: span 4; grid-row: span 2; }
+.feature-title { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
+.feature-subtitle { color: #aaa; font-size: 12px; line-height: 1.5; }
+.detimgs { max-width: 100%; height: 125px; object-fit: contain; margin-top: 18px; position: relative; z-index: 1; }
+.feature-card:nth-child(1) .detimgs, .feature-card:nth-child(7) .detimgs { height: 185px; }
+
+@media (max-width: 800px) {
+  .gpu-hero, .gpu-hero-inner { min-height: auto; }
+  .gpu-hero-inner { grid-template-columns: 1fr; gap: 0; }
+  .gpu-copy { padding: 55px 0 20px; text-align: center; }
+  .gpu-tagline { margin-left: auto; margin-right: auto; }
+  .gpu-stats { justify-content: center; }
+  .gpu-visual { height: 330px; }
+  .gpu-visual img { max-height: 320px; }
+  .features-grid { grid-template-columns: 1fr; grid-auto-rows: auto; }
+  .feature-card:nth-child(n) { grid-column: auto; grid-row: auto; min-height: 205px; }
+  .performance-banner { text-align: center; }
+}
+
+@media (max-width: 480px) {
+  .gpu-section, .features-grid, .performance-banner { width: 90%; }
+  .gpu-copy h1 { letter-spacing: -1px; }
+  .gpu-visual { height: 260px; }
+  .gpu-visual img { max-height: 250px; }
+}
