@@ -2,6 +2,12 @@
 
 A web-based gaming hardware storefront project focused on graphics cards and gaming laptops, with a ROG-inspired visual design and a PHP/MySQL backend for account functionality.
 
+## 🌐 Live Demo
+
+**[Open the Vortex website](https://afiffaour.github.io/Vortex/)**
+
+The GitHub Pages deployment publishes the original static frontend from `Project/`. PHP/MySQL features remain available when the project is run through a PHP server such as XAMPP.
+
 ## ✨ Features
 
 - Gaming-oriented storefront interface.
@@ -37,6 +43,7 @@ Project/
 
 Notable pages include:
 
+- `index.html` — static Pages-compatible homepage based on the original Vortex frontend.
 - `GraphicCards.html` — graphics-card catalogue.
 - `5080.html` / `5090.html` — GPU product pages.
 - `Laptop.html` — laptop catalogue.
@@ -49,7 +56,7 @@ Notable pages include:
 
 The repository includes a MariaDB/MySQL dump in `Project/SQL.sql`. It defines a `users` table containing username, password, and email fields for the account system.
 
-> **Security:** the SQL dump currently contains a plaintext demo credential. Do not use it in production. Passwords should be stored using a modern password-hashing function such as `password_hash()` and verified with `password_verify()`. Any credentials committed to a public repository should be considered exposed and rotated.
+> **Security:** the SQL dump should not contain production credentials. Passwords should be stored using a modern password-hashing function such as `password_hash()` and verified with `password_verify()`.
 
 ## 🚀 Local Setup
 
