@@ -1,10 +1,1 @@
-<button onclick="history.back()">
-  <img src="images/logo.png" alt="vortex logo" class="logo"></img>
-</button>
-
-function toggleSearchBar(){
-    const SearchBar=document.getElementById("SearchBar");
-    SearchBar.style.display=SearchBar.style.display==='block'?'none':'block';
-}
-
-
+function toggleSearchBar(){const bar=document.getElementById('SearchBar');if(!bar)return;bar.style.display=bar.style.display==='block'?'none':'block';if(bar.style.display==='block'){const input=bar.querySelector('input');if(input)input.focus()}}document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.search-icon').forEach(icon=>icon.addEventListener('click',function(e){e.preventDefault();toggleSearchBar()}));document.querySelectorAll('.dropdown > a').forEach(link=>link.addEventListener('click',function(e){e.preventDefault();const menu=this.nextElementSibling;if(menu)menu.classList.toggle('show')}));});
