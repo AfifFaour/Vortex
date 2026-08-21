@@ -1,16 +1,14 @@
 -- phpMyAdmin SQL Dump
--- version 5.2.1
--- https://www.phpmyadmin.net/
+-- Database schema for Vortex
 --
--- Host: 127.0.0.1
--- Generation Time: May 19, 2025 at 06:14 AM
--- Server version: 10.4.32-MariaDB
--- PHP Version: 8.2.12
+-- NOTE: No real/default user credentials are included in this dump.
+-- Create an administrator account through the application's registration/
+-- administration flow or insert a properly hashed password according to
+-- the application's authentication implementation.
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
 SET time_zone = "+00:00";
-
 
 /*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
 /*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
@@ -31,34 +29,22 @@ CREATE TABLE `users` (
   `username` varchar(50) NOT NULL,
   `password` varchar(100) NOT NULL,
   `email` varchar(100) NOT NULL
-) 
+);
 
 --
--- Dumping data for table `users`
+-- No seeded credentials are included.
 --
-
-INSERT INTO `users` (`username`, `password`, `email`) VALUES
-('Admin', 'admin123', 'admin123@gmail.com');
+-- Do not store plaintext passwords in this table. The application should
+-- store passwords using a strong password-hashing algorithm such as Argon2id
+-- or bcrypt.
 
 --
 -- Indexes for dumped tables
 --
 
---
--- Indexes for table `users`
---
 ALTER TABLE `users`
-  ADD PRIMARY KEY (`password`),
   ADD UNIQUE KEY `username` (`username`),
   ADD UNIQUE KEY `email` (`email`);
-
---
--- AUTO_INCREMENT for dumped tables
---
-
---
--- AUTO_INCREMENT for table `users`
---
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
 /*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
