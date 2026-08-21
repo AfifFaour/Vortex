@@ -5,13 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="products.css" rel="stylesheet">
-    <title>Grapgics Cards</title>
+    <title>Graphics Cards</title>
 </head>
 
 <body>
     <div id="container">
         <header>
-            <a href="index.php">
+            <a href="index.html">
                 <img src="images/logo.png" alt="vortex logo" class="logo">
             </a>
             <ul class="main-nav">
@@ -29,8 +29,8 @@
                             <div class="product-category">
                                 <h4>External Graphic Docks</h4>
                                 <ul>
-                  <li><a href="5080.html">rtx 5080</a></li>
-                  <li><a href="5090.html">rtx 5090</a></li>
+                                    <li><a href="5080.html">rtx 5080</a></li>
+                                    <li><a href="5090.html">rtx 5090</a></li>
                                 </ul>
                             </div>
                         </div>
@@ -38,29 +38,27 @@
                 </li>
             </ul>
 
-            <form action="search.php" method="GET" class="search-form">
+            <form action="#" method="GET" class="search-form" onsubmit="return false;">
                 <i class="fas fa-search search-icon" onclick="toggleSearchBar()"></i>
                 <div class="SearchBar" id="SearchBar">
-                    <input type="text" name="query" placeholder="" required <button type="submit"></>
+                    <input type="text" name="query" placeholder="Search">
                 </div>
             </form>
         </header>
 
         <section class="carousel-container">
             <div class="carousel-slide">
-                <img src="images/gc1.webp" class="carousel-image active" />
-                <img src="images/gc2.webp" class="carousel-image" />
+                <img src="images/gc1.webp" class="carousel-image active" alt="Graphics cards">
+                <img src="images/gc2.webp" class="carousel-image" alt="Graphics cards">
             </div>
 
-            <button class="carousel-btn prev">&#10094;</button>
-            <button class="carousel-btn next">&#10095;</button>
+            <button class="carousel-btn prev" type="button">&#10094;</button>
+            <button class="carousel-btn next" type="button">&#10095;</button>
 
             <div class="carousel-controls-minimal">
-                <button id="firstSlideBtn" class="bar-btn"></button>
-                <button id="secondSlideBtn" class="bar-btn"></button>
-                <button id="pausePlayBtn" class="pause-play-btn">
-                    &#10073;&#10073;
-                </button>
+                <button id="firstSlideBtn" class="bar-btn" type="button"></button>
+                <button id="secondSlideBtn" class="bar-btn" type="button"></button>
+                <button id="pausePlayBtn" class="pause-play-btn" type="button">&#10073;&#10073;</button>
             </div>
         </section>
         <br /><br /><br /><br />
@@ -70,13 +68,13 @@
         <div class="prodmenu">
             <div class="prodimage">
                 <a href="5080.html">
-                    <img src="images/5080.png" alt="" class="prodimg" />
+                    <img src="images/5080.png" alt="RTX 5080" class="prodimg">
                 </a>
                 <a class="AA" href="5080.html">RTX™ 5080</a>
             </div>
             <div class="prodimage">
                 <a href="5090.html">
-                    <img src="images/5090.png" alt="" class="prodimg1" />
+                    <img src="images/5090.png" alt="RTX 5090" class="prodimg1">
                 </a>
                 <a class="AA" href="5090.html">RTX™ 5090</a>
             </div>
@@ -84,6 +82,7 @@
         <br /><br />
 
         <script src="JS.js"></script>
+    </div>
 </body>
 
 </html>
