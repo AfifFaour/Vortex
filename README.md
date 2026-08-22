@@ -1,24 +1,24 @@
 # Vortex ⚡
 
-A web-based gaming hardware storefront project focused on graphics cards and gaming laptops, with a ROG-inspired visual design and a PHP/MySQL backend for account functionality.
+Vortex is a gaming-hardware storefront website built around a dark, ROG-inspired visual style. It presents gaming laptops and graphics cards and includes a PHP/MySQL account system for local/server-side use.
 
 ## 🌐 Live Demo
 
-**[Open the Vortex website](https://afiffaour.github.io/Vortex/)**
+**[Open the Vortex demo](https://afiffaour.github.io/Vortex/)**
 
-The GitHub Pages deployment publishes the original static frontend from `Project/`. PHP/MySQL features remain available when the project is run through a PHP server such as XAMPP.
+The GitHub Pages demo serves the static website from `Project/`. PHP and MySQL features are **not executed by GitHub Pages**; use a PHP-capable server such as XAMPP for the complete application.
 
 ## ✨ Features
 
-- Gaming-oriented storefront interface.
-- Product pages for graphics cards and laptops.
-- Product navigation and category dropdowns.
-- Image carousels and interactive frontend elements.
-- Account creation and login-related PHP pages.
-- Dashboard functionality.
-- MySQL-backed user data.
-- Responsive styling using Bootstrap and custom CSS.
-- Dedicated About/Mission section and branded visual assets.
+- Gaming laptop and graphics-card catalogue pages
+- Individual product pages for the featured GPUs
+- Product/category navigation
+- Responsive layouts and Bootstrap components
+- JavaScript-powered interactive elements and carousel
+- Branded gaming/cyber visual design
+- PHP account creation and dashboard pages
+- MySQL/MariaDB database schema for user accounts
+- About/Mission page
 
 ## 🛠️ Tech Stack
 
@@ -26,54 +26,66 @@ The GitHub Pages deployment publishes the original static frontend from `Project
 - **UI framework:** Bootstrap 5.3.6
 - **Backend:** PHP
 - **Database:** MySQL / MariaDB
-- **Development environment:** compatible with a local PHP server such as XAMPP
+- **Local server:** XAMPP, Apache, or another PHP-capable server
 
 ## 📁 Project Structure
 
 ```text
-Project/
-├── *.html                 # Product and informational pages
-├── *.php                  # Dynamic pages and account/dashboard logic
-├── *.css                  # Page-specific and shared styles
-├── *.js                   # Client-side interactions
-├── SQL.sql                # Database schema/data dump
-├── bootstrap-5.3.6-dist/ # Bootstrap assets
-└── images/                # Product and branding assets
+Vortex/
+├── Project/                  # Main website source
+│   ├── *.html                # Public/static pages
+│   ├── *.php                 # Server-side/account pages
+│   ├── *.css                 # Stylesheets
+│   ├── *.js                  # Client-side scripts
+│   ├── images/               # Website assets
+│   ├── bootstrap-5.3.6-dist/ # Bootstrap assets
+│   ├── SQL.sql               # Database schema
+│   └── config.php            # Local database configuration
+├── .github/workflows/        # GitHub Pages deployment
+└── README.md
 ```
 
-Notable pages include:
+Important pages include:
 
-- `index.html` — static Pages-compatible homepage based on the original Vortex frontend.
-- `GraphicCards.html` — graphics-card catalogue.
-- `5080.html` / `5090.html` — GPU product pages.
-- `Laptop.html` — laptop catalogue.
-- `aboutV.html` — brand mission page.
-- `CreateAcc.php` — account creation flow.
-- `dashbourd.php` — dashboard page.
-- `config.php` — database configuration.
+- `index.html` — homepage
+- `GraphicCards.html` — graphics-card catalogue
+- `5080.html` / `5090.html` — featured GPU pages
+- `Laptop.html` — laptop catalogue
+- `aboutV.html` — About/Mission page
+- `CreateAcc.php` — PHP account creation flow
+- `dashbourd.php` — dashboard
+- `config.php` — database connection configuration
 
 ## 🗄️ Database
 
-The repository includes a MariaDB/MySQL dump in `Project/SQL.sql`. It defines a `users` table containing username, password, and email fields for the account system.
+`Project/SQL.sql` contains the MySQL/MariaDB schema used by the account functionality.
 
-> **Security:** the SQL dump should not contain production credentials. Passwords should be stored using a modern password-hashing function such as `password_hash()` and verified with `password_verify()`.
+**Do not commit real database credentials or production secrets.** Keep environment-specific credentials out of source control and use secure password hashing for user passwords.
 
-## 🚀 Local Setup
+## 🚀 Run Locally
 
-1. Install PHP and MariaDB/MySQL, or use a local development stack such as XAMPP.
-2. Place the `Project` directory inside the server's web root.
-3. Create the database represented by `SQL.sql` using phpMyAdmin or the MySQL CLI.
-4. Update `config.php` with local database credentials.
-5. Start Apache and MySQL.
-6. Open the project through the local PHP server.
+### Static website
+
+You can open the static pages directly in a browser, or serve the `Project/` directory with a local web server.
+
+### Full PHP/MySQL version
+
+1. Install XAMPP or another PHP + MySQL/MariaDB environment.
+2. Copy the repository's `Project/` directory into the server web root.
+3. Create/import the database using `Project/SQL.sql`.
+4. Configure `Project/config.php` with your local database host, database name, username, and password.
+5. Start Apache and MySQL/MariaDB.
+6. Open the project through the local server URL rather than `file://`.
+
+> GitHub Pages can host the static HTML/CSS/JS portion, but it cannot run the PHP backend or connect directly to MySQL.
 
 ## 🎨 Design
 
-The visual direction uses dark gaming aesthetics, product-focused layouts, custom CSS, Bootstrap components, image carousels, and ROG-inspired branding.
+Vortex uses a dark gaming aesthetic with neon/cyber-inspired visuals, product-focused layouts, Bootstrap components, custom CSS, and interactive JavaScript elements.
 
 ## 📌 Project Status
 
-Academic web-development project demonstrating full-stack fundamentals: frontend layout, client-side interaction, PHP server-side processing, database integration, and authentication-related flows.
+Completed academic web-development project demonstrating frontend design, responsive UI, JavaScript interaction, PHP server-side processing, MySQL integration, and basic account functionality.
 
 ## 👤 Author
 
