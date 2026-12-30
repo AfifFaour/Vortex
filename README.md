@@ -1,92 +1,72 @@
-# Vortex ⚡
+# Vortex
 
-Vortex is a gaming-hardware storefront website built around a dark, ROG-inspired visual style. It presents gaming laptops and graphics cards and includes a PHP/MySQL account system for local/server-side use.
+A gaming-hardware storefront concept featuring gaming laptops and graphics cards, built with HTML, CSS, JavaScript, PHP, and MySQL.
 
-## 🌐 Live Demo
+[Live demo](https://afiffaour.github.io/Vortex/) · [Source code](https://github.com/AfifFaour/Vortex)
 
-**[Open the Vortex demo](https://afiffaour.github.io/Vortex/)**
+> The GitHub Pages demo serves the static HTML, CSS, and JavaScript experience. PHP and MySQL features require a PHP-capable server and are not executed by GitHub Pages.
 
-The GitHub Pages demo serves the static website from `Project/`. PHP and MySQL features are **not executed by GitHub Pages**; use a PHP-capable server such as XAMPP for the complete application.
+## Overview
 
-## ✨ Features
+Vortex presents gaming hardware through a dark, product-focused interface inspired by gaming technology brands. The project includes catalogue pages, individual GPU pages, responsive navigation, and a PHP/MySQL account flow for local hosting.
 
-- Gaming laptop and graphics-card catalogue pages
-- Individual product pages for the featured GPUs
-- Product/category navigation
-- Responsive layouts and Bootstrap components
-- JavaScript-powered interactive elements and carousel
-- Branded gaming/cyber visual design
-- PHP account creation and dashboard pages
-- MySQL/MariaDB database schema for user accounts
-- About/Mission page
+## Features
 
-## 🛠️ Tech Stack
+- Gaming laptop and graphics-card catalogues.
+- Dedicated pages for featured graphics cards.
+- Product and category navigation.
+- Responsive layouts built with Bootstrap and custom CSS.
+- JavaScript interactions and carousel behaviour.
+- PHP account creation and dashboard pages.
+- MySQL/MariaDB schema for account functionality.
+- About and mission content.
 
-- **Frontend:** HTML, CSS, JavaScript
-- **UI framework:** Bootstrap 5.3.6
-- **Backend:** PHP
-- **Database:** MySQL / MariaDB
-- **Local server:** XAMPP, Apache, or another PHP-capable server
+## Technology
 
-## 📁 Project Structure
+| Area | Stack |
+|---|---|
+| Frontend | HTML, CSS, JavaScript |
+| UI framework | Bootstrap 5.3.6 |
+| Backend | PHP |
+| Database | MySQL / MariaDB |
+| Local environment | XAMPP, Apache, or another PHP-capable server |
+
+## Project structure
 
 ```text
-Vortex/
-├── Project/                  # Main website source
-│   ├── *.html                # Public/static pages
-│   ├── *.php                 # Server-side/account pages
-│   ├── *.css                 # Stylesheets
-│   ├── *.js                  # Client-side scripts
-│   ├── images/               # Website assets
-│   ├── bootstrap-5.3.6-dist/ # Bootstrap assets
-│   ├── SQL.sql               # Database schema
-│   └── config.php            # Local database configuration
-├── .github/workflows/        # GitHub Pages deployment
-└── README.md
+Project/
+├── *.html                  Static website pages
+├── *.php                   Server-side pages
+├── *.css / *.js            Styles and interactions
+├── images/                 Product and interface assets
+├── bootstrap-5.3.6-dist/   Bootstrap assets
+├── SQL.sql                 Database schema
+└── config.php              Local database configuration
 ```
 
-Important pages include:
+Key pages include `index.html`, `GraphicCards.html`, `5080.html`, `5090.html`, `Laptop.html`, and `aboutV.html`.
 
-- `index.html` — homepage
-- `GraphicCards.html` — graphics-card catalogue
-- `5080.html` / `5090.html` — featured GPU pages
-- `Laptop.html` — laptop catalogue
-- `aboutV.html` — About/Mission page
-- `CreateAcc.php` — PHP account creation flow
-- `dashbourd.php` — dashboard
-- `config.php` — database connection configuration
+## Run locally
 
-## 🗄️ Database
+### Static version
 
-`Project/SQL.sql` contains the MySQL/MariaDB schema used by the account functionality.
+Open the static pages in a browser or serve the `Project/` directory using a local web server.
 
-**Do not commit real database credentials or production secrets.** Keep environment-specific credentials out of source control and use secure password hashing for user passwords.
+### PHP and MySQL version
 
-## 🚀 Run Locally
-
-### Static website
-
-You can open the static pages directly in a browser, or serve the `Project/` directory with a local web server.
-
-### Full PHP/MySQL version
-
-1. Install XAMPP or another PHP + MySQL/MariaDB environment.
-2. Copy the repository's `Project/` directory into the server web root.
-3. Create/import the database using `Project/SQL.sql`.
-4. Configure `Project/config.php` with your local database host, database name, username, and password.
+1. Install XAMPP or another PHP and MySQL/MariaDB environment.
+2. Place the `Project/` directory in the server web root.
+3. Create a database and import `Project/SQL.sql`.
+4. Configure `Project/config.php` with local database credentials.
 5. Start Apache and MySQL/MariaDB.
-6. Open the project through the local server URL rather than `file://`.
+6. Open the project through the local server URL.
 
-> GitHub Pages can host the static HTML/CSS/JS portion, but it cannot run the PHP backend or connect directly to MySQL.
+Keep real credentials outside source control. Do not use production credentials in a local configuration committed to GitHub.
 
-## 🎨 Design
+## Project context
 
-Vortex uses a dark gaming aesthetic with neon/cyber-inspired visuals, product-focused layouts, Bootstrap components, custom CSS, and interactive JavaScript elements.
+Vortex was developed as a web-development project to practise responsive frontend design, interactive JavaScript, PHP server-side processing, and relational database integration.
 
-## 📌 Project Status
+## Author
 
-Completed academic web-development project demonstrating frontend design, responsive UI, JavaScript interaction, PHP server-side processing, MySQL integration, and basic account functionality.
-
-## 👤 Author
-
-**Afif Faour** — https://github.com/AfifFaour
+**Afif Faour** · [GitHub](https://github.com/AfifFaour)
