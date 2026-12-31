@@ -78,7 +78,7 @@ function nextSlide() {
 function startAutoSlide() {
   if (autoSlider) clearInterval(autoSlider);
   autoSlider = setInterval(nextSlide, 5000);
-  // DO NOT change isPaused here!
+  // Keep pause state unchanged when starting or stopping the timer.
 }
 
 function stopAutoSlide() {
