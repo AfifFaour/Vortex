@@ -83,7 +83,7 @@ function startAutoSlide() {
 
 function stopAutoSlide() {
   clearInterval(autoSlider);
-  // DO NOT change isPaused here!
+  // Keep pause state unchanged when starting or stopping the timer.
 }
 
 function resetAutoSlide() {
