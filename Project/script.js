@@ -10,9 +10,6 @@ function add(){
     const option = select.options[select.selectedIndex];
     option.style.color="red";
   }
-
-  
-//start of section 1
 function myMove() {
   
     const elem = document.getElementById("animate");   
@@ -29,19 +26,12 @@ function myMove() {
       }
     }
   }
-  //end of section 1
-
-//section 2
   const myArr = ["Orange", "Banana", "Mango", "Kiwi" , "Made By Adel"];
 
 
 for (const item of myArr) {
   console.log(item);
 }
-//end of section 2
-
-
-//section 3
 document.addEventListener("DOMContentLoaded", function() {
     const paragraph = document.querySelector("p1");
     if (paragraph) {
@@ -55,15 +45,8 @@ document.addEventListener("DOMContentLoaded", function() {
         nodeList[i].style.backgroundColor = "red";
     }
 });
-//end of section 3 
-
-
-//section 4 
-
 function myFunction() {
-    // Get the value of the input field with id="numb"
     let x = document.getElementById("numb").value;
-    // If x is Not a Number or less than one or greater than 10
     let text;
     if (isNaN(x) || x < 1 || x > 10) {
       text = "Input not valid";
@@ -72,22 +55,12 @@ function myFunction() {
     }
     document.getElementById("demo").innerHTML = text;
   }
-
-  //end of section 4 
-
-
-  //section5 
   document.addEventListener("DOMContentLoaded", function(){
   document.getElementById("myBtn").addEventListener("click", myFunction);
   function myFunction() {
     alert ("Hello World!");
   }
 });
-  //end of section 5
-
-
-
-  //section 6
 function handleBulbSwitch(command)
 { if (command === "ON")
         {
@@ -109,14 +82,9 @@ function turnOff()
 { 
     document.getElementById("bulbImage")
     .src = 'images/bulb-off.png';
-    // document.querySelector("#bulbImage").src = 'images/bulb-off.png';
     document.querySelector("#switchBtn")
     .value = "ON";
 }
-//end of section 6
-
-
-//section 7
 function handleCompute()
 {
 let n1 = document.getElementById("num1");
@@ -132,11 +100,6 @@ let op = document.querySelector("#operation").value;
     }
 
 }
-//end of section 7
-
-
-//section8 
-
 document.addEventListener("DOMContentLoaded", function () {
     let language = document.getElementById("language");
     let given = document.getElementById("userinput");
@@ -152,10 +115,6 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     };
 });
-
-//end of section 8
-
-//section 10
 document.addEventListener('DOMContentLoaded', function() {
     const form = document.getElementById('userForm');
     const tableBody = document.getElementById('userTable').querySelector('tbody');
@@ -208,17 +167,6 @@ document.addEventListener('DOMContentLoaded', function() {
       }
     });
   });
-//end of section 10
-
-
-
-
-
-
-
-
-//final table 
-
 document.addEventListener('DOMContentLoaded', function () {
   const form = document.getElementById('rowForm2');
   const tableBody = document.getElementById('dataTable2').querySelector('tbody');
@@ -274,8 +222,6 @@ document.addEventListener('DOMContentLoaded', function () {
   deleteCityBtn.addEventListener('click', function () {
     const selectedValue = cityMgmtSelect.value;
     if (!selectedValue) return;
-
-    // Remove from both selects
     Array.from(citySelect.options).forEach(opt => {
       if (opt.value === selectedValue) opt.remove();
     });
@@ -298,17 +244,12 @@ document.addEventListener('DOMContentLoaded', function () {
       tableBody.removeChild(tableBody.lastChild);
     }
   });
-
-  // Delegate deletion for each row
   tableBody.addEventListener('click', function (e) {
     if (e.target.classList.contains('deleteRowBtn')) {
       e.target.closest('tr').remove();
     }
   });
 });
-
-
-///extra discoooooo yayyyyy
  let discoInterval;
     let toggle = false;
 
